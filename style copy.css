@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+main{
+    height: 100%;
+    width: 100%;
+}
+div{
+    background-color: rgb(250, 198, 10);
+    width: 80%;
+    height: 90%;
+     margin: 20px auto ;
+     background-size: contain;
+     background-image: url(https://getdrawings.com/vectors/pikachu-vector-23.png);
+     background-repeat: no-repeat;
+     background-position:right 100px center;
+    
+}
+nav{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+
+
+}
+nav img{
+    width: 100px;
+    height: 50px;
+}
+nav i{
+    font-size: 40px;
+
+}
+   .gen{
+    font-size: 16px;
+    color: rgba(44, 44, 43, 1);
+    padding-top: 40px;
+    padding-left: 40px;
+
+   }
+   h1{
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    padding-left: 40px;
+    font-family: hi ;
+   }
+    p{
+     font-size: 10px;
+     color: rgb(0, 0, 0);
+     padding-left: 40px;
+     padding-top: 30px;
+    }
